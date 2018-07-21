@@ -1,4 +1,3 @@
-# Add packages
 Guide to install packages like React, Preact, Vue...
 
 
